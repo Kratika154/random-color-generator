@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Color Palette Generator</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Theme Toggle -->
+    <button id="themeBtn" class="theme-btn">
+        🌙
+    </button>
+
+    <div class="container">
+
+        <h1>🎨 Color Palette Generator</h1>
+
+        <p class="subtitle">
+            Generate beautiful random colors with one click.
+        </p>
+
+        <!-- Color Card -->
+        <div class="color-card">
+
+            <div id="colorBox" class="color-box"></div>
+
+            <div class="color-info">
+
+                <h2 id="rgbText">
+                    RGB : rgb(255,255,255)
+                </h2>
+
+                <h3 id="hexText">
+                    HEX : #FFFFFF
+                </h3>
+
+                <p id="brightness">
+                    Brightness : Light
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- Buttons -->
+        <div class="buttons">
+
+            <button id="generateBtn">
+                🎲 Generate Color
+            </button>
+
+            <button id="copyBtn">
+                📋 Copy HEX
+            </button>
+
+            <button id="favBtn">
+                ❤️ Add Favorite
+            </button>
+
+        </div>
+
+        <!-- History -->
+        <section class="history-section">
+
+            <h2>Recent Colors</h2>
+
+            <div id="history" class="history-list">
+
+            </div>
+
+        </section>
+
+        <!-- Favorites -->
+        <section class="favorite-section">
+
+            <h2>❤️ Favorite Colors</h2>
+
+            <div id="favorites" class="favorite-list">
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <!-- Toast -->
+    <div id="toast" class="toast">
+        Copied Successfully!
+    </div>
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            Built with ❤️ using HTML, CSS & JavaScript
+        </p>
+
+        <p>
+            Press <b>Spacebar</b> to generate a new color.
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
